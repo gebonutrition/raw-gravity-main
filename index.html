@@ -1,0 +1,1158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="Raw Coffee+ by Raw Gravity × Take My Muffin. Low-caffeine Arabica with a functional blend in a limited-edition pouch.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Raw Gravity × Take My Muffin — Raw Coffee+">
+  <meta property="og:description" content="A different kind of coffee ritual. Meet the Raw Gravity × Take My Muffin limited edition.">
+  <meta property="og:image" content="https://rawgravity.coffee/assets/hero-bg.png">
+  <link rel="canonical" href="https://rawgravity.coffee/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/hero-bg.png" fetchpriority="high">
+  <title>Raw Gravity × Take My Muffin | Raw Coffee+</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --ink: #101010;
+      --panel: #151515;
+      --panel-raised: #1b1b1b;
+      --white: #fff;
+      --muted: #b7b7b7;
+      --orange: #f7941d;
+      --line: rgba(255, 255, 255, .12);
+      --content: 1180px;
+      font-family: Inter, Arial, sans-serif;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--ink);
+    }
+
+    body {
+      margin: 0;
+      min-width: 320px;
+      overflow-x: hidden;
+      background: var(--ink);
+      color: var(--white);
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    a:focus-visible,
+    summary:focus-visible {
+      outline: 3px solid var(--orange);
+      outline-offset: 4px;
+    }
+
+    .skip-link {
+      position: fixed;
+      z-index: 20;
+      top: 10px;
+      left: 10px;
+      padding: 10px 14px;
+      transform: translateY(-160%);
+      border-radius: 6px;
+      background: var(--orange);
+      color: #141414;
+      font-weight: 800;
+    }
+
+    .skip-link:focus {
+      transform: translateY(0);
+    }
+
+    .site-header {
+      position: relative;
+      z-index: 2;
+      border-bottom: 1px solid var(--line);
+      background: #111;
+    }
+
+    .header-inner {
+      width: min(100% - 40px, var(--content));
+      min-height: 60px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .edition-label,
+    .header-brand {
+      white-space: nowrap;
+      text-transform: uppercase;
+    }
+
+    .edition-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: #c4c4c4;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .2em;
+    }
+
+    .edition-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--orange);
+    }
+
+    .header-brand {
+      font-family: Anton, Impact, sans-serif;
+      font-size: 17px;
+      letter-spacing: .18em;
+    }
+
+    .hero {
+      position: relative;
+      isolation: isolate;
+      display: flex;
+      align-items: center;
+      min-height: clamp(650px, calc(100svh - 60px), 920px);
+      overflow: hidden;
+      border-bottom: 1px solid var(--line);
+      background: #0e0e0e;
+    }
+
+    .hero-art,
+    .hero-shade {
+      position: absolute;
+      z-index: -1;
+      inset: 0;
+    }
+
+    .hero-art img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 70% center;
+    }
+
+    .hero-shade {
+      background: linear-gradient(90deg, #0e0e0e 0%, rgba(14, 14, 14, .94) 27%, rgba(14, 14, 14, .66) 43%, rgba(14, 14, 14, .06) 74%);
+    }
+
+    .hero-inner {
+      width: min(100% - 40px, var(--content));
+      margin: 0 auto;
+      padding: 86px 0;
+    }
+
+    .hero-copy {
+      width: min(100%, 560px);
+    }
+
+    .eyebrow-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px 18px;
+      margin-bottom: 22px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--orange);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      width: 26px;
+      height: 1px;
+      background: currentColor;
+      content: "";
+    }
+
+    .fan-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 7px 12px;
+      border: 1px solid rgba(247, 148, 29, .6);
+      border-radius: 999px;
+      background: rgba(14, 14, 14, .55);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+    }
+
+    .fan-badge strong {
+      color: var(--orange);
+      font-family: Anton, Impact, sans-serif;
+      font-size: 16px;
+      font-weight: 400;
+      letter-spacing: 0;
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+      margin-top: 0;
+    }
+
+    .hero h1,
+    .display-heading {
+      margin-bottom: 22px;
+      font-family: Anton, Impact, sans-serif;
+      font-weight: 400;
+      letter-spacing: .005em;
+      line-height: .96;
+      text-transform: uppercase;
+      text-wrap: balance;
+    }
+
+    .hero h1 {
+      font-size: clamp(54px, 7.4vw, 92px);
+    }
+
+    .accent {
+      color: var(--orange);
+    }
+
+    .hero-description {
+      max-width: 500px;
+      margin-bottom: 25px;
+      color: #c3c3c3;
+      font-size: clamp(16px, 1.7vw, 19px);
+      line-height: 1.6;
+      text-wrap: pretty;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px 20px;
+      margin-bottom: 27px;
+    }
+
+    .buy-button {
+      display: inline-flex;
+      min-height: 58px;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 0 30px;
+      border: 0;
+      border-radius: 999px;
+      background: var(--orange);
+      box-shadow: 0 10px 30px rgba(247, 148, 29, .24);
+      color: #17120d;
+      font-size: 16px;
+      font-weight: 800;
+      transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
+    }
+
+    .buy-button:hover {
+      transform: translateY(-2px);
+      background: #ffa236;
+      box-shadow: 0 14px 38px rgba(247, 148, 29, .35);
+    }
+
+    .buy-button:active {
+      transform: translateY(0);
+    }
+
+    .buy-button .arrow {
+      font-size: 20px;
+      line-height: 1;
+    }
+
+    .cta-note {
+      color: #c6c6c6;
+      font-size: 13px;
+    }
+
+    .badge-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px 16px;
+      padding-top: 17px;
+      border-top: 1px solid var(--line);
+    }
+
+    .badge-list span {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: #bcbcbc;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .07em;
+      text-transform: uppercase;
+    }
+
+    .badge-list span::before {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--orange);
+      content: "";
+    }
+
+    .section {
+      padding: 92px 20px;
+    }
+
+    .container {
+      width: min(100%, var(--content));
+      margin: 0 auto;
+    }
+
+    .section-heading {
+      max-width: 760px;
+      margin: 0 auto 44px;
+      text-align: center;
+    }
+
+    .section-kicker {
+      display: block;
+      margin-bottom: 14px;
+      color: var(--orange);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+    }
+
+    .display-heading {
+      margin-bottom: 16px;
+      font-size: clamp(38px, 5.3vw, 64px);
+    }
+
+    .section-intro {
+      margin: 0;
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.7;
+      text-wrap: pretty;
+    }
+
+    .about-section {
+      background: var(--panel);
+    }
+
+    .accordion {
+      width: min(100%, 880px);
+      margin: 0 auto;
+      border-top: 1px solid var(--line);
+    }
+
+    .accordion-item {
+      border-bottom: 1px solid var(--line);
+    }
+
+    .accordion-item summary {
+      display: grid;
+      grid-template-columns: 44px minmax(0, 1fr) 40px;
+      align-items: center;
+      gap: 14px;
+      padding: 22px 4px;
+      cursor: pointer;
+      list-style: none;
+    }
+
+    .accordion-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .accordion-number {
+      color: var(--orange);
+      font-family: Anton, Impact, sans-serif;
+      font-size: 18px;
+      letter-spacing: .08em;
+    }
+
+    .accordion-title {
+      font-size: clamp(15px, 1.6vw, 19px);
+      font-weight: 800;
+      letter-spacing: .035em;
+      line-height: 1.35;
+      text-transform: uppercase;
+    }
+
+    .accordion-icon {
+      display: grid;
+      width: 36px;
+      height: 36px;
+      place-items: center;
+      justify-self: end;
+      border: 1px solid rgba(255, 255, 255, .25);
+      border-radius: 50%;
+      color: var(--white);
+      font-size: 21px;
+      line-height: 1;
+      transition: background .2s ease, color .2s ease, border-color .2s ease;
+    }
+
+    .accordion-item[open] .accordion-icon {
+      border-color: var(--orange);
+      background: var(--orange);
+      color: #17120d;
+    }
+
+    .accordion-icon::before {
+      content: "+";
+    }
+
+    .accordion-item[open] .accordion-icon::before {
+      content: "−";
+    }
+
+    .accordion-answer {
+      max-width: 760px;
+      padding: 0 56px 24px 62px;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.75;
+    }
+
+    .accordion-answer p:last-child {
+      margin-bottom: 0;
+    }
+
+    .ingredient-section {
+      position: relative;
+      overflow: hidden;
+      background: radial-gradient(40% 55% at 50% 58%, rgba(247, 148, 29, .14), transparent 70%), #101010;
+    }
+
+    .ingredient-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(270px, 1.12fr) minmax(0, 1fr);
+      align-items: center;
+      gap: 24px 38px;
+    }
+
+    .ingredient-list {
+      min-width: 0;
+    }
+
+    .ingredient-item {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      padding: 18px 0 20px;
+      border-top: 1px solid var(--line);
+    }
+
+    .ingredient-name-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 4px 10px;
+    }
+
+    .ingredient-name {
+      font-size: 15px;
+      font-weight: 700;
+      line-height: 1.35;
+    }
+
+    .ingredient-dose {
+      color: var(--orange);
+      font-family: Anton, Impact, sans-serif;
+      font-size: 18px;
+      white-space: nowrap;
+    }
+
+    .ingredient-detail {
+      color: #aaa;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    .ingredient-photo {
+      position: relative;
+      width: 100%;
+      max-width: 410px;
+      margin: 0 auto;
+      aspect-ratio: 1;
+    }
+
+    .ingredient-photo::before {
+      position: absolute;
+      z-index: 0;
+      inset: 4%;
+      border-radius: 50%;
+      background: rgba(247, 148, 29, .16);
+      content: "";
+      filter: blur(40px);
+    }
+
+    .ingredient-photo img {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      -webkit-mask-image: radial-gradient(circle, #000 62%, transparent 76%);
+      mask-image: radial-gradient(circle, #000 62%, transparent 76%);
+    }
+
+    .quality-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 34px;
+    }
+
+    .quality-pill {
+      padding: 9px 14px;
+      border: 1px solid rgba(247, 148, 29, .45);
+      border-radius: 999px;
+      color: #e6e6e6;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .ritual-section {
+      padding: 72px 20px;
+      background: #18120c;
+    }
+
+    .ritual-card {
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(300px, .9fr);
+      align-items: center;
+      gap: 30px;
+      overflow: hidden;
+      padding: clamp(26px, 5vw, 62px);
+      border: 1px solid rgba(247, 148, 29, .35);
+      border-radius: 24px;
+      background: linear-gradient(125deg, #21150c, #311b0b 58%, #1a120c);
+    }
+
+    .ritual-copy {
+      position: relative;
+      z-index: 1;
+      max-width: 540px;
+    }
+
+    .ritual-copy .display-heading {
+      margin-bottom: 18px;
+    }
+
+    .ritual-copy p {
+      max-width: 500px;
+      margin-bottom: 24px;
+      color: #c4bcb5;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    .ritual-visual {
+      width: min(100%, 440px);
+      justify-self: center;
+      filter: drop-shadow(0 18px 28px rgba(0, 0, 0, .35));
+    }
+
+    .ritual-visual img {
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+    }
+
+    .site-footer {
+      padding: 52px 20px 34px;
+      border-top: 1px solid var(--line);
+      background: #101010;
+    }
+
+    .footer-inner {
+      width: min(100%, 1000px);
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 21px;
+      text-align: center;
+    }
+
+    .footer-logo {
+      width: 142px;
+      height: auto;
+      mix-blend-mode: screen;
+    }
+
+    .footer-contact {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      color: #c4c4c4;
+      font-size: 13px;
+      line-height: 1.7;
+    }
+
+    .footer-contact strong {
+      color: var(--white);
+    }
+
+    .social-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .social-links a {
+      display: inline-flex;
+      min-height: 42px;
+      align-items: center;
+      padding: 0 16px;
+      border: 1px solid rgba(255, 255, 255, .18);
+      border-radius: 999px;
+      color: #f0f0f0;
+      font-size: 12px;
+      font-weight: 700;
+      transition: border-color .18s ease, color .18s ease;
+    }
+
+    .social-links a:hover {
+      border-color: var(--orange);
+      color: var(--orange);
+    }
+
+    .footer-rule {
+      width: 100%;
+      height: 1px;
+      background: var(--line);
+    }
+
+    .disclaimer,
+    .copyright {
+      margin: 0;
+      color: #aaa;
+      font-size: 11px;
+      line-height: 1.7;
+    }
+
+    .disclaimer {
+      max-width: 720px;
+    }
+
+    @media (max-width: 960px) {
+      .hero {
+        display: block;
+        min-height: 0;
+      }
+
+      .hero-art {
+        position: relative;
+        inset: auto;
+        z-index: 0;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        max-height: 520px;
+        overflow: hidden;
+      }
+
+      .hero-art img {
+        object-position: 78% center;
+      }
+
+      .hero-shade {
+        display: none;
+      }
+
+      .hero-inner {
+        padding: 28px 0 56px;
+      }
+
+      .hero-copy {
+        width: min(100%, 700px);
+        margin: 0 auto;
+      }
+
+      .hero h1 {
+        font-size: clamp(50px, 9.5vw, 76px);
+      }
+
+      .ingredient-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px 34px;
+      }
+
+      .ingredient-photo {
+        grid-column: 1 / -1;
+        grid-row: 1;
+        width: min(64vw, 390px);
+      }
+
+      .ritual-card {
+        grid-template-columns: minmax(0, 1fr) minmax(250px, .85fr);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .header-inner {
+        width: calc(100% - 28px);
+        min-height: 52px;
+        gap: 10px;
+      }
+
+      .edition-label {
+        gap: 7px;
+        font-size: 9px;
+        letter-spacing: .12em;
+      }
+
+      .header-brand {
+        font-size: 14px;
+        letter-spacing: .12em;
+      }
+
+      .hero-art {
+        aspect-ratio: 1.34;
+      }
+
+      .hero-art img {
+        object-position: 80% center;
+      }
+
+      .hero-inner {
+        width: calc(100% - 40px);
+        padding: 24px 0 42px;
+      }
+
+      .eyebrow-row {
+        gap: 10px;
+        margin-bottom: 18px;
+      }
+
+      .eyebrow {
+        font-size: 10px;
+        letter-spacing: .16em;
+      }
+
+      .fan-badge {
+        padding: 6px 9px;
+        font-size: 9px;
+      }
+
+      .hero h1 {
+        margin-bottom: 17px;
+        font-size: clamp(39px, 10.7vw, 52px);
+      }
+
+      .hero-description {
+        margin-bottom: 20px;
+        font-size: 15px;
+        line-height: 1.55;
+      }
+
+      .cta-row {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 11px;
+        margin-bottom: 22px;
+      }
+
+      .buy-button {
+        width: min(100%, 320px);
+        min-height: 54px;
+      }
+
+      .badge-list {
+        gap: 9px 13px;
+      }
+
+      .badge-list span {
+        font-size: 10px;
+      }
+
+      .section {
+        padding: 66px 20px;
+      }
+
+      .section-heading {
+        margin-bottom: 32px;
+      }
+
+      .section-kicker {
+        margin-bottom: 11px;
+        font-size: 10px;
+      }
+
+      .display-heading {
+        font-size: clamp(36px, 9.5vw, 48px);
+      }
+
+      .section-intro {
+        font-size: 14px;
+      }
+
+      .accordion-item summary {
+        grid-template-columns: 34px minmax(0, 1fr) 34px;
+        gap: 10px;
+        padding: 18px 0;
+      }
+
+      .accordion-number {
+        font-size: 16px;
+      }
+
+      .accordion-title {
+        font-size: 14px;
+      }
+
+      .accordion-icon {
+        width: 32px;
+        height: 32px;
+      }
+
+      .accordion-answer {
+        padding: 0 3px 21px 44px;
+        font-size: 14px;
+      }
+
+      .ingredient-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0;
+      }
+
+      .ingredient-photo {
+        grid-column: auto;
+        grid-row: auto;
+        width: min(82vw, 330px);
+        margin-bottom: 25px;
+      }
+
+      .ingredient-item {
+        padding: 16px 0 17px;
+      }
+
+      .ingredient-name {
+        font-size: 14px;
+      }
+
+      .ingredient-dose {
+        font-size: 17px;
+      }
+
+      .quality-row {
+        justify-content: flex-start;
+        margin-top: 25px;
+      }
+
+      .quality-pill {
+        font-size: 10px;
+      }
+
+      .ritual-section {
+        padding: 46px 16px;
+      }
+
+      .ritual-card {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 8px;
+        padding: 28px 22px;
+        border-radius: 18px;
+      }
+
+      .ritual-copy p {
+        font-size: 14px;
+      }
+
+      .ritual-visual {
+        width: min(100%, 350px);
+        margin-top: 4px;
+      }
+
+      .site-footer {
+        padding: 42px 18px 28px;
+      }
+
+      .footer-contact {
+        font-size: 12px;
+      }
+    }
+
+    @media (max-width: 360px) {
+      .edition-label {
+        font-size: 8px;
+        letter-spacing: .08em;
+      }
+
+      .header-brand {
+        font-size: 12px;
+      }
+
+      .hero h1 {
+        font-size: 37px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <span class="edition-label"><span class="edition-dot" aria-hidden="true"></span>Limited collab edition</span>
+      <a class="header-brand" href="#top" aria-label="Raw Gravity home">Raw Gravity</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-art" aria-hidden="true">
+        <img src="assets/hero-bg.png" alt="" fetchpriority="high" decoding="async">
+      </div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow-row">
+            <span class="eyebrow">Exclusive edition</span>
+            <span class="fan-badge"><strong>−25%</strong> Fans only</span>
+          </div>
+          <h1 id="hero-title">Raw Gravity <span class="accent">×</span><br>Take My Muffin</h1>
+          <p class="hero-description">Mushroom coffee with low-caffeine Arabica and a functional blend featuring Lion’s Mane, creatine, and adaptogens.</p>
+          <div class="cta-row">
+            <a class="buy-button" href="https://www.amazon.com/dp/B0GTWJ3K1R" target="_blank" rel="noopener noreferrer">
+              Get my coffee <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+            <span class="cta-note">Find the Raw Coffee+ limited edition on Amazon.</span>
+          </div>
+          <div class="badge-list" aria-label="Product attributes">
+            <span>Made in USA</span>
+            <span>Vegan friendly</span>
+            <span>Non-GMO</span>
+            <span>No proprietary blends</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-heading">
+          <span class="section-kicker">A little more than coffee</span>
+          <h2 class="display-heading" id="about-title">What is Raw Gravity Coffee+?</h2>
+          <p class="section-intro">A low-caffeine Arabica coffee blend with functional ingredients, made for a simple daily cup.</p>
+        </header>
+
+        <div class="accordion">
+          <details class="accordion-item" open>
+            <summary>
+              <span class="accordion-number">01</span>
+              <span class="accordion-title">A functional blend in one scoop</span>
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="accordion-answer">
+              <p>Raw Coffee+ brings together low-caffeine Arabica, Lion’s Mane, creatine, amino acids, and adaptogens. Ingredient amounts are listed in the formula section below.</p>
+            </div>
+          </details>
+          <details class="accordion-item">
+            <summary>
+              <span class="accordion-number">02</span>
+              <span class="accordion-title">Rich Arabica, lower caffeine</span>
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="accordion-answer">
+              <p>The product label lists 100% Arabica coffee and approximately 23 mg of caffeine per serving. Check the package for the latest ingredient and serving information.</p>
+            </div>
+          </details>
+          <details class="accordion-item">
+            <summary>
+              <span class="accordion-number">03</span>
+              <span class="accordion-title">Easy to make your way</span>
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="accordion-answer">
+              <p>Stir one scoop into hot water, then add your preferred milk or creamer. Follow the directions on the product label.</p>
+            </div>
+          </details>
+          <details class="accordion-item">
+            <summary>
+              <span class="accordion-number">04</span>
+              <span class="accordion-title">A real limited-edition collaboration</span>
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="accordion-answer">
+              <p>The Raw Gravity × Take My Muffin pouch pairs the coffee formula with exclusive collaboration artwork.</p>
+            </div>
+          </details>
+          <details class="accordion-item">
+            <summary>
+              <span class="accordion-number">05</span>
+              <span class="accordion-title">Made in the USA</span>
+              <span class="accordion-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="accordion-answer">
+              <p>The package states that Raw Coffee+ is made in the USA. Refer to the product label for manufacturing and dietary details.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section ingredient-section" aria-labelledby="ingredients-title">
+      <div class="container">
+        <header class="section-heading">
+          <span class="section-kicker">Formula · per serving</span>
+          <h2 class="display-heading" id="ingredients-title">Every ingredient has a job</h2>
+          <p class="section-intro">The amounts below follow the supplied product artwork. Confirm the final package label before publishing.</p>
+        </header>
+
+        <div class="ingredient-grid">
+          <div class="ingredient-list">
+            <div class="ingredient-item">
+              <div class="ingredient-name-row"><span class="ingredient-name">Creatine Monohydrate</span><span class="ingredient-dose">3,000 mg</span></div>
+              <span class="ingredient-detail">Creatine monohydrate</span>
+            </div>
+            <div class="ingredient-item">
+              <div class="ingredient-name-row"><span class="ingredient-name">100% Arabica Coffee</span><span class="ingredient-dose">2,300 mg</span></div>
+              <span class="ingredient-detail">Approximately 23 mg caffeine per serving</span>
+            </div>
+            <div class="ingredient-item">
+              <div class="ingredient-name-row"><span class="ingredient-name">Lion’s Mane 10:1</span><span class="ingredient-dose">1,000 mg</span></div>
+              <span class="ingredient-detail">Lion’s Mane extract</span>
+            </div>
+            <div class="ingredient-item">
+              <div class="ingredient-name-row"><span class="ingredient-name">Taurine</span><span class="ingredient-dose">200 mg</span></div>
+              <span class="ingredient-detail">Taurine</span>
+            </div>
+            <div class="ingredient-item">
+              <div class="ingredient-name-row"><span class="ingredient-name">L-Theanine</span><span class="ingredient-dose">100 mg</span></div>
+              <span class="ingredient-detail">L-Theanine</span>
+            </div>
+          </div>
+
+          <figure class="ingredient-photo">
+            <img src="assets/ingredients-photo-dark.png" alt="Raw Coffee+ pouch with coffee and Lion’s Mane mushrooms" loading="lazy" decoding="async">
+          </figure>
+
+          <div class="ingredient-list">
+            <div class="ingredient-item">
+              <div class="ingredient-name-row"><span class="ingredient-name">L-Tyrosine</span><span class="ingredient-dose">100 mg</span></div>
+              <span class="ingredient-detail">L-Tyrosine</span>
+            </div>
+            <div class="ingredient-item">
+              <div class="ingredient-name-row"><span class="ingredient-name">Holy Basil</span><span class="ingredient-dose">100 mg</span></div>
+              <span class="ingredient-detail">Holy Basil extract</span>
+            </div>
+            <div class="ingredient-item">
+              <div class="ingredient-name-row"><span class="ingredient-name">Bacopa Monnieri</span><span class="ingredient-dose">100 mg</span></div>
+              <span class="ingredient-detail">Bacopa extract</span>
+            </div>
+            <div class="ingredient-item">
+              <div class="ingredient-name-row"><span class="ingredient-name">Ginkgo Biloba 10:1</span><span class="ingredient-dose">100 mg</span></div>
+              <span class="ingredient-detail">Ginkgo Biloba extract</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="quality-row" aria-label="Product attributes">
+          <span class="quality-pill">Vegan friendly</span>
+          <span class="quality-pill">Non-GMO</span>
+          <span class="quality-pill">No proprietary blends</span>
+          <span class="quality-pill">Made in USA</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="ritual-section" aria-labelledby="ritual-title">
+      <div class="container">
+        <div class="ritual-card">
+          <div class="ritual-copy">
+            <span class="section-kicker">The original drop</span>
+            <h2 class="display-heading" id="ritual-title">Real collab.<br>Real pouch.</h2>
+            <p>Take My Muffin artwork on the pouch. Raw Gravity coffee and functional ingredients in your cup. Get the limited edition while it’s available.</p>
+            <a class="buy-button" href="https://www.amazon.com/dp/B0GTWJ3K1R" target="_blank" rel="noopener noreferrer">
+              Shop Raw Coffee+ <span class="arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <div class="ritual-visual">
+            <img src="assets/hero-pack-glass.png" alt="Raw Coffee+ pouch beside an iced coffee" loading="lazy" decoding="async">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a href="#top" aria-label="Back to top"><img class="footer-logo" src="assets/raw-gravity-logo.png" alt="Raw Gravity" loading="lazy" decoding="async"></a>
+      <div class="footer-contact">
+        <strong>Gebo Nutrition Corp</strong>
+        <span>525 Randall Ave Ste 100 PMB 538, Cheyenne, WY 82001, United States</span>
+        <a href="mailto:marketingrawgravity@gmail.com">marketingrawgravity@gmail.com</a>
+      </div>
+      <nav class="social-links" aria-label="Social media">
+        <a href="https://www.tiktok.com/@rawgravity.official" target="_blank" rel="noopener noreferrer">TikTok</a>
+        <a href="https://www.instagram.com/rawgravity.official" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.youtube.com/@rawgravity.official" target="_blank" rel="noopener noreferrer">YouTube</a>
+      </nav>
+      <div class="footer-rule" aria-hidden="true"></div>
+      <p class="disclaimer">Dietary Supplement. These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease. Check the product label for complete ingredients, directions, and warnings.</p>
+      <p class="copyright">© 2026 Raw Gravity. All rights reserved. Amazon is a trademark of Amazon.com, Inc.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.accordion-item').forEach((item) => {
+      item.addEventListener('toggle', () => {
+        if (!item.open) return;
+        document.querySelectorAll('.accordion-item').forEach((other) => {
+          if (other !== item) other.open = false;
+        });
+      });
+    });
+  </script>
+</body>
+</html>
