@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="facebook-domain-verification" content="dd6mmno0maiclt0eh2m4glwwjrjdti" />
   <meta name="theme-color" content="#101010">
   <meta name="description" content="Raw Coffee+ by Raw Gravity × Take My Muffin. Low-caffeine Arabica with a functional blend in a limited-edition pouch.">
   <meta property="og:type" content="website">
@@ -446,6 +447,50 @@
       margin-bottom: 0;
     }
 
+    .benefit-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      margin: 34px auto 0;
+    }
+
+    .benefit-card {
+      min-height: 152px;
+      padding: 22px;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      background: rgba(255, 255, 255, .01);
+    }
+
+    .benefit-icon {
+      display: block;
+      width: 22px;
+      height: 22px;
+      margin-bottom: 14px;
+      color: var(--orange);
+    }
+
+    .benefit-card h3 {
+      margin-bottom: 10px;
+      font-size: 13px;
+      font-weight: 800;
+      line-height: 1.35;
+      text-transform: uppercase;
+    }
+
+    .benefit-card p {
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.55;
+    }
+
+    .section-cta {
+      display: flex;
+      justify-content: center;
+      margin-top: 36px;
+    }
+
     .ingredient-section {
       position: relative;
       overflow: hidden;
@@ -545,52 +590,106 @@
       text-transform: uppercase;
     }
 
-    .ritual-section {
-      padding: 72px 20px;
-      background: #18120c;
+    .review-section {
+      background: #121212;
     }
 
-    .ritual-card {
-      position: relative;
+    .review-heading-row {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 28px;
+    }
+
+    .review-heading-row .section-heading {
+      margin: 0;
+      text-align: left;
+    }
+
+    .review-heading-row .display-heading {
+      margin-bottom: 0;
+    }
+
+    .review-controls {
+      display: flex;
+      flex: 0 0 auto;
+      gap: 10px;
+      padding-bottom: 3px;
+    }
+
+    .review-control {
       display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(300px, .9fr);
-      align-items: center;
-      gap: 30px;
-      overflow: hidden;
-      padding: clamp(26px, 5vw, 62px);
-      border: 1px solid rgba(247, 148, 29, .35);
-      border-radius: 24px;
-      background: linear-gradient(125deg, #21150c, #311b0b 58%, #1a120c);
+      width: 44px;
+      height: 44px;
+      place-items: center;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      background: transparent;
+      color: var(--white);
+      font: inherit;
+      font-size: 20px;
+      cursor: pointer;
     }
 
-    .ritual-copy {
-      position: relative;
-      z-index: 1;
-      max-width: 540px;
+    .review-control:hover {
+      border-color: var(--orange);
+      color: var(--orange);
     }
 
-    .ritual-copy .display-heading {
-      margin-bottom: 18px;
+    .review-track {
+      display: flex;
+      gap: 14px;
+      overflow-x: auto;
+      overscroll-behavior-inline: contain;
+      padding: 0 0 4px;
+      scrollbar-width: none;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
     }
 
-    .ritual-copy p {
-      max-width: 500px;
-      margin-bottom: 24px;
-      color: #c4bcb5;
-      font-size: 16px;
-      line-height: 1.7;
+    .review-track::-webkit-scrollbar {
+      display: none;
     }
 
-    .ritual-visual {
-      width: min(100%, 440px);
-      justify-self: center;
-      filter: drop-shadow(0 18px 28px rgba(0, 0, 0, .35));
+    .review-card {
+      display: flex;
+      min-height: 210px;
+      flex: 0 0 calc((100% - 28px) / 3);
+      flex-direction: column;
+      padding: 25px;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      scroll-snap-align: start;
     }
 
-    .ritual-visual img {
-      width: 100%;
-      height: auto;
-      object-fit: contain;
+    .review-stars {
+      margin-bottom: 16px;
+      color: var(--orange);
+      font-size: 13px;
+      letter-spacing: .16em;
+    }
+
+    .review-quote {
+      flex: 1;
+      margin-bottom: 22px;
+      font-size: 14px;
+      line-height: 1.65;
+    }
+
+    .review-author {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      padding-top: 15px;
+      border-top: 1px solid var(--line);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .review-detail {
+      color: var(--muted);
+      font-weight: 400;
     }
 
     .site-footer {
@@ -719,8 +818,12 @@
         width: min(64vw, 390px);
       }
 
-      .ritual-card {
-        grid-template-columns: minmax(0, 1fr) minmax(250px, .85fr);
+      .benefit-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .review-card {
+        flex-basis: calc((100% - 14px) / 2);
       }
     }
 
@@ -879,24 +982,42 @@
         font-size: 10px;
       }
 
-      .ritual-section {
-        padding: 46px 16px;
+      .benefit-card {
+        min-height: 142px;
+        padding: 17px;
+        border-radius: 16px;
       }
 
-      .ritual-card {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 8px;
-        padding: 28px 22px;
-        border-radius: 18px;
+      .benefit-card h3 {
+        font-size: 11px;
       }
 
-      .ritual-copy p {
-        font-size: 14px;
+      .benefit-card p {
+        font-size: 11px;
       }
 
-      .ritual-visual {
-        width: min(100%, 350px);
-        margin-top: 4px;
+      .review-heading-row {
+        align-items: end;
+        gap: 12px;
+      }
+
+      .review-heading-row .display-heading {
+        font-size: clamp(30px, 8.5vw, 42px);
+      }
+
+      .review-controls {
+        gap: 6px;
+      }
+
+      .review-control {
+        width: 36px;
+        height: 36px;
+      }
+
+      .review-card {
+        min-height: 205px;
+        flex-basis: 88%;
+        padding: 21px;
       }
 
       .site-footer {
@@ -961,12 +1082,12 @@
             <span class="fan-badge"><strong>−25%</strong> Fans only</span>
           </div>
           <h1 id="hero-title">Raw Gravity <span class="accent">×</span><br>Take My Muffin</h1>
-          <p class="hero-description">Mushroom coffee with low-caffeine Arabica and a functional blend featuring Lion’s Mane, creatine, and adaptogens.</p>
+          <p class="hero-description">Mushroom Coffee Nootropic Blend with Lion's Mane, Creatine &amp; Adaptogens - Vegan &amp; Pure Functional Coffee Alternative</p>
           <div class="cta-row">
             <a class="buy-button" href="https://www.amazon.com/dp/B0GTWJ3K1R" target="_blank" rel="noopener noreferrer">
-              Get my coffee <span class="arrow" aria-hidden="true">↗</span>
+              Get my discount <span class="arrow" aria-hidden="true">→</span>
             </a>
-            <span class="cta-note">Find the Raw Coffee+ limited edition on Amazon.</span>
+            <span class="cta-note">Fan code for −25% on Amazon</span>
           </div>
           <div class="badge-list" aria-label="Product attributes">
             <span>Made in USA</span>
@@ -1038,6 +1159,32 @@
             </div>
           </details>
         </div>
+
+        <div class="benefit-grid" aria-label="Potential product benefits">
+          <article class="benefit-card">
+            <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="3"/></svg>
+            <h3>Sharp mental focus</h3>
+            <p>Clear head and better focus on anything you do.</p>
+          </article>
+          <article class="benefit-card">
+            <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12c2.4-5.8 4.8 5.8 7.2 0s4.8-5.8 7.2 0 4.8 5.8 7.2 0"/></svg>
+            <h3>Healthy stress support</h3>
+            <p>Less stress, more calm, even when life gets busy.</p>
+          </article>
+          <article class="benefit-card">
+            <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="17" height="12" rx="2"/><path d="M23 10v4M7 10v4m4-4v4m4-4v4"/></svg>
+            <h3>Adaptive resilience</h3>
+            <p>Faster recovery and more energy after tough days.</p>
+          </article>
+          <article class="benefit-card">
+            <svg class="benefit-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg>
+            <h3>Immune support</h3>
+            <p>Stronger body defenses all year round.</p>
+          </article>
+        </div>
+        <div class="section-cta">
+          <a class="buy-button" href="https://www.amazon.com/dp/B0GTWJ3K1R" target="_blank" rel="noopener noreferrer">Get my discount <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
       </div>
     </section>
 
@@ -1106,20 +1253,37 @@
       </div>
     </section>
 
-    <section class="ritual-section" aria-labelledby="ritual-title">
+    <section class="section review-section" aria-labelledby="reviews-title">
       <div class="container">
-        <div class="ritual-card">
-          <div class="ritual-copy">
-            <span class="section-kicker">The original drop</span>
-            <h2 class="display-heading" id="ritual-title">Real collab.<br>Real pouch.</h2>
-            <p>Take My Muffin artwork on the pouch. Raw Gravity coffee and functional ingredients in your cup. Get the limited edition while it’s available.</p>
-            <a class="buy-button" href="https://www.amazon.com/dp/B0GTWJ3K1R" target="_blank" rel="noopener noreferrer">
-              Shop Raw Coffee+ <span class="arrow" aria-hidden="true">↗</span>
-            </a>
+        <div class="review-heading-row">
+          <header class="section-heading">
+            <span class="section-kicker">Reviews</span>
+            <h2 class="display-heading" id="reviews-title">What real buyers say</h2>
+          </header>
+          <div class="review-controls" aria-label="Review navigation">
+            <button class="review-control" type="button" data-review-direction="-1" aria-label="Previous reviews">←</button>
+            <button class="review-control" type="button" data-review-direction="1" aria-label="Next reviews">→</button>
           </div>
-          <div class="ritual-visual">
-            <img src="assets/hero-pack-glass.png" alt="Raw Coffee+ pouch beside an iced coffee" loading="lazy" decoding="async">
-          </div>
+        </div>
+        <div class="review-track" id="review-track" aria-label="Customer reviews">
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="review-quote">“I'm not a 'wellness' guy but this actually replaced my energy drink habit.”</p>
+            <div class="review-author"><span>Jake R.</span><span class="review-detail">27</span></div>
+          </article>
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="review-quote">“Grabbed it for the TMM packaging, stayed for the focus during my study sessions.”</p>
+            <div class="review-author"><span>Nina K.</span><span class="review-detail">22</span></div>
+          </article>
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <p class="review-quote">“Creatine in coffee sounds insane until you read the studies. Then it sounds obvious.”</p>
+            <div class="review-author"><span>r/nootropics</span><span class="review-detail">verified purchase</span></div>
+          </article>
+        </div>
+        <div class="section-cta">
+          <a class="buy-button" href="https://www.amazon.com/dp/B0GTWJ3K1R" target="_blank" rel="noopener noreferrer">Get my discount <span class="arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
     </section>
@@ -1145,6 +1309,18 @@
   </footer>
 
   <script>
+    const reviewTrack = document.querySelector('#review-track');
+    document.querySelectorAll('[data-review-direction]').forEach((button) => {
+      button.addEventListener('click', () => {
+        const reviewCard = reviewTrack.querySelector('.review-card');
+        const gap = Number.parseFloat(getComputedStyle(reviewTrack).gap) || 0;
+        reviewTrack.scrollBy({
+          left: (reviewCard.getBoundingClientRect().width + gap) * Number(button.dataset.reviewDirection),
+          behavior: 'smooth'
+        });
+      });
+    });
+
     document.querySelectorAll('.accordion-item').forEach((item) => {
       item.addEventListener('toggle', () => {
         if (!item.open) return;
@@ -1156,3 +1332,4 @@
   </script>
 </body>
 </html>
+
