@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="Raw Gravity Mobile Terms of Service for SMS and text messaging.">
+  <link rel="canonical" href="https://rawgravity.coffee/terms">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <title>Terms of Service | Raw Gravity</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --ink: #101010;
+      --panel: #151515;
+      --white: #fff;
+      --muted: #b7b7b7;
+      --orange: #f7941d;
+      --line: rgba(255, 255, 255, .12);
+      --content: 1180px;
+      font-family: Inter, Arial, sans-serif;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      min-width: 320px;
+      background: var(--ink);
+    }
+
+    body {
+      min-width: 320px;
+      margin: 0;
+      background: var(--ink);
+      color: var(--white);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    a:focus-visible {
+      outline: 3px solid var(--orange);
+      outline-offset: 4px;
+    }
+
+    .site-header {
+      border-bottom: 1px solid var(--line);
+      background: #111;
+    }
+
+    .header-inner {
+      display: flex;
+      width: min(100% - 40px, var(--content));
+      min-height: 60px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      margin: 0 auto;
+    }
+
+    .edition-label,
+    .header-brand {
+      white-space: nowrap;
+      text-transform: uppercase;
+    }
+
+    .edition-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: #c4c4c4;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .2em;
+    }
+
+    .edition-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--orange);
+    }
+
+    .header-brand {
+      font-family: Anton, Impact, sans-serif;
+      font-size: 17px;
+      letter-spacing: .18em;
+    }
+
+    .terms-main {
+      min-height: calc(100vh - 60px);
+      padding: clamp(54px, 8vw, 100px) 20px 90px;
+      background: radial-gradient(40% 24% at 50% 0%, rgba(247, 148, 29, .1), transparent 100%), var(--ink);
+    }
+
+    .terms-container {
+      width: min(100%, 880px);
+      margin: 0 auto;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin-bottom: 35px;
+      color: var(--orange);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .section-kicker {
+      display: block;
+      margin-bottom: 13px;
+      color: var(--orange);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+    }
+
+    h1,
+    h2,
+    p {
+      margin-top: 0;
+    }
+
+    h1,
+    h2 {
+      font-family: Anton, Impact, sans-serif;
+      font-weight: 400;
+      line-height: 1.05;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin-bottom: 16px;
+      font-size: clamp(46px, 8vw, 76px);
+    }
+
+    .last-updated {
+      margin-bottom: 52px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .terms-copy {
+      padding-top: 30px;
+      border-top: 1px solid var(--line);
+    }
+
+    h2 {
+      margin-bottom: 24px;
+      color: var(--orange);
+      font-size: clamp(26px, 4vw, 36px);
+    }
+
+    .terms-copy p {
+      margin-bottom: 20px;
+      color: #d0d0d0;
+      font-size: 15px;
+      line-height: 1.8;
+      overflow-wrap: anywhere;
+    }
+
+    .terms-copy a {
+      color: var(--orange);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .site-footer {
+      padding: 32px 20px;
+      border-top: 1px solid var(--line);
+      background: #101010;
+    }
+
+    .footer-inner {
+      display: flex;
+      width: min(100%, var(--content));
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      margin: 0 auto;
+    }
+
+    .footer-brand {
+      color: var(--white);
+      font-family: Anton, Impact, sans-serif;
+      font-size: 14px;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+
+    .footer-inner p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 11px;
+      line-height: 1.6;
+      text-align: center;
+    }
+
+    .footer-inner > a:last-child {
+      color: var(--orange);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    @media (max-width: 600px) {
+      .header-inner {
+        width: calc(100% - 28px);
+        min-height: 52px;
+        gap: 10px;
+      }
+
+      .edition-label {
+        gap: 7px;
+        font-size: 8px;
+        letter-spacing: .08em;
+      }
+
+      .header-brand {
+        font-size: 12px;
+        letter-spacing: .1em;
+      }
+
+      .terms-main {
+        padding: 46px 20px 64px;
+      }
+
+      .back-link {
+        margin-bottom: 28px;
+      }
+
+      .last-updated {
+        margin-bottom: 38px;
+      }
+
+      .terms-copy p {
+        font-size: 14px;
+        line-height: 1.75;
+      }
+
+      .footer-inner {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <span class="edition-label"><span class="edition-dot" aria-hidden="true"></span>Limited collab edition</span>
+      <a class="header-brand" href="/" aria-label="Raw Gravity home">Raw Gravity</a>
+    </div>
+  </header>
+
+  <main class="terms-main">
+    <article class="terms-container">
+      <a class="back-link" href="/">← Back to Raw Gravity</a>
+      <span class="section-kicker">Raw Gravity</span>
+      <h1>Terms of Service</h1>
+      <p class="last-updated">Last updated: Sept. 30, 2026</p>
+
+      <section class="terms-copy" aria-labelledby="mobile-terms-title">
+        <h2 id="mobile-terms-title">Mobile Terms of Service</h2>
+        <p>The Raw Gravity mobile message service (the “Service”) is operated by Raw Gravity (“we” or “us”). Your use of the Service constitutes your agreement to these terms and conditions (“Mobile Terms”). We may modify or cancel the Service or any of its features without notice. To the extent permitted by applicable law, we may also modify these Mobile Terms at any time and your continued use of the Service following the effective date of any such changes shall constitute your acceptance of such changes.</p>
+        <p>By consenting to Raw Gravity’s SMS/text messaging service, you agree to receive recurring SMS/text messages from and on behalf of Raw Gravity through your wireless provider to the mobile number you provided, even if your mobile number is registered on any state or federal Do Not Call list. Text messages may be sent using an automatic telephone dialing system or other technology. Service-related messages may include updates, alerts, and information (e.g., order updates, account alerts, etc.). Promotional messages may include promotions, specials, and other marketing offers (e.g., cart reminders).</p>
+        <p>You understand that you do not have to sign up for this program in order to make any purchases, and your consent is not a condition of any purchase with Raw Gravity. Your participation in this program is completely voluntary.</p>
+        <p>We do not charge for the Service, but you are responsible for all charges and fees associated with text messaging imposed by your wireless provider. Message frequency varies. Message and data rates may apply. Check your mobile plan and contact your wireless provider for details. You are solely responsible for all charges related to SMS/text messages, including charges from your wireless provider.</p>
+        <p>You may opt out of the Service at any time. Text the single keyword command <strong>STOP</strong> to <a href="sms:+18336968235">+1 (833) 696-8235</a> or click the unsubscribe link (where available) in any text message to cancel. You’ll receive a one-time opt-out confirmation text message. No further messages will be sent to your mobile device, unless initiated by you. If you have subscribed to other Raw Gravity mobile message programs and wish to cancel, except where applicable law requires otherwise, you will need to opt out separately from those programs by following the instructions provided in their respective mobile terms.</p>
+        <p>For Service support or assistance, text <strong>HELP</strong> to <a href="sms:+18336968235">+1 (833) 696-8235</a> or email <a href="mailto:marketingrawgravity@gmail.com">marketingrawgravity@gmail.com</a>.</p>
+        <p>We may change any short code or telephone number we use to operate the Service at any time and will notify you of these changes. You acknowledge that any messages, including any STOP or HELP requests, you send to a short code or telephone number we have changed may not be received and we will not be responsible for honoring requests made in such messages.</p>
+        <p>The wireless carriers supported by the Service are not liable for delayed or undelivered messages. You agree to provide us with a valid mobile number. If you get a new mobile number, you will need to sign up for the program with your new number.</p>
+        <p>To the extent permitted by applicable law, you agree that we will not be liable for failed, delayed, or misdirected delivery of any information sent through the Service, any errors in such information, and/or any action you may or may not take in reliance on the information or Service.</p>
+        <p>We respect your right to privacy. To see how we collect and use your personal information, please see our Privacy Notice.</p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="footer-brand" href="/">Raw Gravity</a>
+      <p>© 2026 Raw Gravity. All rights reserved.</p>
+      <a href="mailto:marketingrawgravity@gmail.com">Contact</a>
+    </div>
+  </footer>
+</body>
+</html>
